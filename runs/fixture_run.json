@@ -1,0 +1,149 @@
+{
+  "run": {
+    "started_at": "2025-12-25T17:15:04.355222Z",
+    "provider": "fixture",
+    "schema_id": "invoice_extract_v1",
+    "dataset": "dataset.jsonl",
+    "threshold": 0.85
+  },
+  "summary": {
+    "total": 3,
+    "passed": 3,
+    "pass_rate": 1.0,
+    "finished_at": "2025-12-25T17:15:04.359102Z"
+  },
+  "cases": [
+    {
+      "id": "inv_001",
+      "passed": true,
+      "overall_score": 1.0,
+      "field_scores": {
+        "vendor_name": 1.0,
+        "invoice_number": 1.0,
+        "invoice_date": 1.0,
+        "due_date": 1.0,
+        "currency": 1.0,
+        "total_amount": 1.0,
+        "tax_amount": 1.0,
+        "purchase_order": 1.0
+      },
+      "schema_errors": [],
+      "pred": {
+        "vendor_name": "ACME GmbH",
+        "invoice_number": "10492",
+        "invoice_date": "2025-11-14",
+        "due_date": "2025-11-28",
+        "currency": "EUR",
+        "total_amount": 1249.9,
+        "tax_amount": 199.9,
+        "purchase_order": "PO-7781"
+      },
+      "expected": {
+        "vendor_name": "ACME GmbH",
+        "invoice_number": "10492",
+        "invoice_date": "2025-11-14",
+        "due_date": "2025-11-28",
+        "currency": "EUR",
+        "total_amount": 1249.9,
+        "tax_amount": 199.9,
+        "purchase_order": "PO-7781"
+      },
+      "usage": {
+        "provider": "fixture"
+      },
+      "latency_ms": 0,
+      "meta": {
+        "source": "email+ocr",
+        "difficulty": "easy"
+      }
+    },
+    {
+      "id": "inv_002",
+      "passed": true,
+      "overall_score": 1.0,
+      "field_scores": {
+        "vendor_name": 1.0,
+        "invoice_number": 1.0,
+        "invoice_date": 1.0,
+        "due_date": 1.0,
+        "currency": 1.0,
+        "total_amount": 1.0,
+        "tax_amount": 1.0,
+        "purchase_order": 1.0
+      },
+      "schema_errors": [],
+      "pred": {
+        "vendor_name": "Nordic Supplies AS",
+        "invoice_number": "NS-8831-A",
+        "invoice_date": "2025-10-03",
+        "due_date": null,
+        "currency": "EUR",
+        "total_amount": 2450.0,
+        "tax_amount": 0.0,
+        "purchase_order": null
+      },
+      "expected": {
+        "vendor_name": "Nordic Supplies AS",
+        "invoice_number": "NS-8831-A",
+        "invoice_date": "2025-10-03",
+        "due_date": null,
+        "currency": "EUR",
+        "total_amount": 2450.0,
+        "tax_amount": 0.0,
+        "purchase_order": null
+      },
+      "usage": {
+        "provider": "fixture"
+      },
+      "latency_ms": 0,
+      "meta": {
+        "source": "ocr",
+        "difficulty": "medium"
+      }
+    },
+    {
+      "id": "inv_003",
+      "passed": true,
+      "overall_score": 1.0,
+      "field_scores": {
+        "vendor_name": 1.0,
+        "invoice_number": 1.0,
+        "invoice_date": 1.0,
+        "due_date": 1.0,
+        "currency": 1.0,
+        "total_amount": 1.0,
+        "tax_amount": 1.0,
+        "purchase_order": 1.0
+      },
+      "schema_errors": [],
+      "pred": {
+        "vendor_name": "ZENCloud Inc.",
+        "invoice_number": "ZC-2025-12-0007",
+        "invoice_date": "2025-12-01",
+        "due_date": "2025-12-01",
+        "currency": "USD",
+        "total_amount": 99.0,
+        "tax_amount": 0.0,
+        "purchase_order": null
+      },
+      "expected": {
+        "vendor_name": "ZENCloud Inc.",
+        "invoice_number": "ZC-2025-12-0007",
+        "invoice_date": "2025-12-01",
+        "due_date": "2025-12-01",
+        "currency": "USD",
+        "total_amount": 99.0,
+        "tax_amount": 0.0,
+        "purchase_order": null
+      },
+      "usage": {
+        "provider": "fixture"
+      },
+      "latency_ms": 0,
+      "meta": {
+        "source": "email",
+        "difficulty": "easy"
+      }
+    }
+  ]
+}
